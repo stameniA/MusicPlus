@@ -1,0 +1,77 @@
+<resources>
+    <string name="app_name">Music Plus</string>
+    <string name="navigate_to_dj">DJ TIPS</string>
+    <string name="navigate_to_production">PRODUCTION TIPS</string>
+    <string name="navigate_up">Production tips</string>
+    <string name="start">MUSIC +</string>
+    <string name="dj">DJ tips</string>
+    <string name="production">Production tips</string>
+
+
+    <string name="title_1">What Does It Mean to Be a Good DJ?</string>
+    <string name="title_2">What Is Beatmatching?</string>
+    <string name="title_3">Get to Know Your Equipment</string>
+    <string name="title_4">Prepare for Your Gig</string>
+    <string name="title_5">Always Carry Backup</string>
+    <string name="title_6">Dynamics in Your Set</string>
+    <string name="title_7">How to Read People</string>
+    <string name="title_8">Advanced Mixing Techniques</string>
+    <string name="title_9">Using Effects in Mixing</string>
+    <string name="title_10">Club vs Festival</string>
+    <string name="title_11">Crate Digging: Finding Unique Tracks</string>
+    <string name="title_12">Organizing Your Library</string>
+    <string name="title_13">Practice Transitions, Not Just Tracks</string>
+    <string name="title_14">Know Your Phrasing</string>
+    <string name="title_15">Don’t Overmix</string>
+
+    <string name="prod_title_1">Start With a Simple Idea</string>
+    <string name="prod_title_2">Use Reference Tracks</string>
+    <string name="prod_title_3">Master EQ Basics</string>
+    <string name="prod_title_4">Layer Your Sounds</string>
+    <string name="prod_title_5">Leave Headroom</string>
+    <string name="prod_title_6">Get Comfortable With Compression</string>
+    <string name="prod_title_7">Use Reverb Wisely</string>
+    <string name="prod_title_8">Focus on Arrangement</string>
+    <string name="prod_title_9">Don’t Overproduce</string>
+    <string name="prod_title_10">Mix at Low Volume</string>
+    <string name="prod_title_11">Trust Your Ears</string>
+    <string name="prod_title_12">Use Automation</string>
+    <string name="prod_title_13">Organize Your Projects</string>
+    <string name="prod_title_14">Finish What You Start</string>
+    <string name="prod_title_15">Take Breaks</string>
+
+
+
+    <string name="text_1">Being a good DJ means creating the right atmosphere, smoothly connecting songs, and keeping the crowd engaged with your track selection and mixing skills.</string>
+    <string name="text_2">Beatmatching is syncing the tempo of two songs so their rhythms match, allowing seamless transitions without breaks in the music.</string>
+    <string name="text_3">Before mixing, familiarize yourself with your mixer, controllers, headphones, and the software you’ll be using.</string>
+    <string name="text_4">Organize your playlist, check your gear, and mentally focus before stepping up to the DJ booth.</string>
+    <string name="text_5">Bring USBs, cables, and even a playlist on your phone—tech can fail, but preparation keeps the music going.</string>
+    <string name="text_6">Build your set’s energy naturally by mixing tracks that gradually increase and decrease intensity to keep the crowd engaged.</string>
+    <string name="text_7">Pay attention to dance moves, facial expressions, and crowd interaction to know when to change style or tempo.</string>
+    <string name="text_8">Learn looping, filtering, and complex transitions to make your set more dynamic and interesting.</string>
+    <string name="text_9">Add depth and character with effects like echo, reverb, and filters—but use them sparingly to avoid overwhelming the mix.</string>
+    <string name="text_10">Festivals usually have bigger, more energetic crowds, while clubs offer a more intimate vibe—adapt your set and techniques accordingly.</string>
+    <string name="text_11">Don’t rely only on charts—explore lesser-known artists, old vinyl, or niche genres to make your sets stand out.</string>
+    <string name="text_12">Use playlists, color coding, and tags in your software to quickly find tracks by genre, mood, or energy level.</string>
+    <string name="text_13">Practicing how songs blend is more important than memorizing tracks. Focus on smooth transitions and phrasing.</string>
+    <string name="text_14">Most music is structured in 4, 8, or 16-bar phrases. Mixing on phrase boundaries makes transitions sound professional.</string>
+    <string name="text_15">Sometimes, letting a track play is better than forcing a complex transition. Know when to step back.</string>
+
+    <string name="prod_text_1">Keep your initial idea simple. A good groove or melody is a great foundation.</string>
+    <string name="prod_text_2">Listen to tracks in a similar style to guide your mix and arrangement decisions.</string>
+    <string name="prod_text_3">Learn how to cut or boost frequencies to make space for each instrument.</string>
+    <string name="prod_text_4">Layer similar sounds to make them fuller and more dynamic.</string>
+    <string name="prod_text_5">Don’t push levels to the max. Leave room for mastering.</string>
+    <string name="prod_text_6">Compression controls dynamics and glues elements together. Practice using it subtly.</string>
+    <string name="prod_text_7">Use reverb to create space but don’t overdo it or the mix becomes muddy.</string>
+    <string name="prod_text_8">Structure your song into clear sections — intro, verse, chorus, etc.</string>
+    <string name="prod_text_9">Sometimes less is more. Avoid cluttering your mix with too many sounds.</string>
+    <string name="prod_text_10">Mixing at low volume helps balance levels more accurately.</string>
+    <string name="prod_text_11">If something doesn’t sound right, trust your ears — not just meters or plugins.</string>
+    <string name="prod_text_12">Automate volume, effects, and filters to add movement and interest.</string>
+    <string name="prod_text_13">Name and color your tracks. A clean project saves time and reduces stress.</string>
+    <string name="prod_text_14">Don\'t get stuck in endless tweaking. Finishing tracks improves your skills.</string>
+    <string name="prod_text_15">Take regular breaks to keep your ears fresh and avoid burnout.</string>
+
+</resources>
